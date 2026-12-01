@@ -38,3 +38,8 @@ out/
 
 ### Kotlin ###
 .kotlin
+
+### AI tools ###
+.claude/
+.serena/
+graphify-out/
